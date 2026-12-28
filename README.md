@@ -1,31 +1,30 @@
-# Keshav Dubey — Engineering Portfolio
+# Keshav Dubey | Software Engineering Portfolio
 
-A responsive, dependency-free software engineering portfolio. The home page introduces engineering focus areas. Project cards describe implementation details from the supplied résumé.
+An Astro and Tailwind CSS portfolio adapted from [DevPortfolio by Ryan Fitzgerald](https://github.com/RyanFitzgerald/devportfolio). The original MIT license is included in `LICENSE.md`.
 
-## Preview
+## Development
 
-Open `index.html` in a browser. For a local HTTP preview, run this command from the portfolio folder.
+Install Node.js and run
 
-```powershell
-python -m http.server 8000
+```sh
+npm ci
+npm run dev
 ```
 
-Then open `http://localhost:8000`.
+The development URL uses the project base path `/KESHAV-DUBEY-PORTFOLIO/`. To use a different base, set `PAGES_BASE_PATH` before running the command.
 
-## Customize
+## Build and publish
 
-- Edit the introduction, background, skills, and contact links in `index.html`.
-- Edit project descriptions and links in both `index.html` and the `projects` object in `app.js`.
-- Change the design tokens at the top of `styles.css` to adjust colors and typography.
+```sh
+npm run build
+```
 
-## Competitive programming counts
+The build generates `dist/` and copies the GitHub Pages entry point, favicon, and generated assets into the repository root. Commit the generated `index.html`, `favicon.svg`, and `_astro/` changes along with your source edits. Configure GitHub Pages to publish from `main` and `/(root)`.
 
-The 28 Dec 2026 snapshot uses 300 solved problems from the [LeetCode profile](https://leetcode.com/u/Keshav_dubey/) and 268 distinct accepted programming problems from the [Codeforces submissions API](https://codeforces.com/api/user.status?handle=keshav_dubey). The combined figure is their sum and may include overlap between platforms.
+## Content
 
-To refresh the snapshot, update the counts, peak rating, difficulty breakdown, and date in `index.html`. Adjust the proportional bars in `styles.css` to match the new totals. For Codeforces, count unique problem IDs with an `OK` verdict in the submissions response.
+Edit `src/config.ts` to update the biography, projects, skills, experience, education, and profile links.
 
-## Publish
-
-Upload the contents of this folder to a static hosting service. For GitHub Pages, place these files in the publishing branch or its configured `docs` folder and select that location in the repository's Pages settings. No build step is required.
+The competitive programming snapshot uses 268 distinct accepted Codeforces problem IDs and 300 LeetCode solves as of 28 Dec 2026. The combined total may include overlap across platforms. Update the snapshot and counts in `src/config.ts` when needed.
 
 The Survey Hub and Urban Nest repository links follow the supplied résumé and point to the `kunal5556` account. Confirm those links before publishing.

@@ -1,0 +1,24 @@
+---
+import { siteConfig } from "../config";
+const links = [
+  ["GitHub", siteConfig.social.github],
+  ["LinkedIn", siteConfig.social.linkedin],
+  ["Codeforces", siteConfig.social.codeforces],
+  ["LeetCode", siteConfig.social.leetcode],
+];
+---
+<footer class="border-t border-gray-200 bg-gray-50 px-6 py-10 sm:px-12 lg:px-24">
+  <div class="section-inner flex flex-col justify-between gap-6 md:flex-row md:items-center">
+    <div>
+      <p class="text-xl font-bold text-gray-900">{siteConfig.name}</p>
+      <p class="mt-1 text-sm text-gray-600">{siteConfig.title}</p>
+    </div>
+    <nav aria-label="Social profiles" class="flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium text-gray-700">
+      {links.map(([label, href]) => <a href={href} target="_blank" rel="noopener noreferrer" class="hover:text-blue-700">{label} ↗</a>)}
+    </nav>
+  </div>
+  <div class="section-inner mt-8 border-t border-gray-200 pt-4 text-xs leading-relaxed text-gray-500">
+    © {new Date().getFullYear()} {siteConfig.name} · Template adapted from
+    <a class="underline hover:text-blue-700" href="https://github.com/RyanFitzgerald/devportfolio" target="_blank" rel="noopener noreferrer">DevPortfolio by Ryan Fitzgerald</a>
+  </div>
+</footer>
