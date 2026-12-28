@@ -3,12 +3,12 @@ import { siteConfig } from "../config";
 ---
 {siteConfig.projects.length > 0 && (
   <section id="projects" class="section-wrap">
-    <div class="section-inner grid grid-cols-1 items-start gap-8 lg:grid-cols-12 lg:gap-16">
-      <div class="lg:col-span-4">
+    <div class="section-inner portfolio-section-layout">
+      <div class="section-heading-column">
         <h2 class="section-title text-gray-900">Projects</h2>
         <div class="section-line"></div>
       </div>
-      <div class="space-y-5 lg:col-span-8">
+      <div class="space-y-5">
         {siteConfig.projects.map((project, index) => (
           <article class="rounded-2xl border border-gray-200 bg-gray-50 p-5 transition duration-300 hover:border-blue-200 hover:bg-white hover:shadow-lg sm:p-8">
             <div class="flex items-start justify-between gap-4">
