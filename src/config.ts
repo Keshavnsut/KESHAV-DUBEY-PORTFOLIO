@@ -12,7 +12,7 @@ export const siteConfig = {
   aboutMe:
     "I’m a computer science student at Netaji Subhas University of Technology, Delhi. I build backend services and full-stack applications, and I enjoy solving algorithmic problems and working on computational systems.",
   skills: [
-    "C++17", "Python", "JavaScript", "TypeScript", "React", "Node.js", "Express",
+    "C++", "Python", "JavaScript", "TypeScript", "React", "Node.js", "Express",
     "FastAPI", "PostgreSQL", "pgvector", "MongoDB", "SQLite", "SQLAlchemy",
     "Git", "CMake", "OpenMP", "Eigen", "Data Structures & Algorithms",
   ],
@@ -73,7 +73,7 @@ export const siteConfig = {
       title: "Research Intern · Quantum & AI Simulation",
       dateRange: "Dec 2025 – Jan 2026",
       bullets: [
-        "Contributed mathematical formulations and computational cost models for a team’s C++17 low-rank quantum circuit simulator.",
+        "Contributed mathematical formulations and computational cost models for a team’s C++ low-rank quantum circuit simulator.",
         "Helped benchmark against Cirq’s density-matrix simulator, reporting a 59× speedup at 14 qubits with fidelity of at least 0.986.",
       ],
     },
